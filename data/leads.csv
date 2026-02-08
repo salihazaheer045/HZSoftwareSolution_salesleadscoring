@@ -1,0 +1,6 @@
+Lead_ID,Name,Email,Website_Visits,Emails_Opened,Budget_Score,Time_on_Site (min),Source,Conversion_Probability (Target)
+101,Ahmed Khan,ahmed@example.com,15,8,90,45,LinkedIn,0.92 (Hot)
+102,Sara Ali,sara@corp.com,2,1,30,5,Cold Call,0.15 (Cold)
+103,John Doe,john@tech.com,8,4,60,20,Web Form,0.55 (Warm)
+104,Zainab R.,zainab@firm.pk,12,10,85,35,Referral,0.88 (Hot)
+105,Omer Shah,omer@startup.com,5,2,40,12,Google Ads,0.35 (Warm)
